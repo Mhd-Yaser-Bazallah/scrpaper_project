@@ -1,0 +1,698 @@
+<!DOCTYPE html>
+<html lang="en">
+<base href="/" />
+<head>
+    <meta charset="utf-8">
+    <title>الجمهورية العربية السورية - وزارة الكهرباء</title>
+    <meta name="description" content="الجمهورية العربية السورية - وزارة الكهرباء" />
+<meta name="keywords" content="الجمهورية العربية السورية - وزارة الكهرباء" />
+<meta name="author" content="الجمهورية العربية السورية - وزارة الكهرباء" />
+<!-- Stylesheets -->
+<link href="css/bootstrap.css" rel="stylesheet">
+<link href="css/style.css" rel="stylesheet">
+<!-- Color File -->
+<link href="css/color.css" rel="stylesheet">
+<!-- Responsive File -->
+<link href="css/responsive.css" rel="stylesheet">
+<link rel="shortcut icon" href="images/favicon.png" type="image/x-icon">
+<link rel="icon" href="images/favicon.png" type="image/x-icon">
+<!-- Responsive Settings -->
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"></head>
+<body>
+
+    <div class="page-wrapper">
+        <div class="preloader">
+    <div class="icon"></div>
+</div>                <header class="main-header header-style-one inner-page-header">
+    <div class="header-top header-top-one">
+        <div class="auto-container">
+		    <div class="inner clearfix">
+                <div class="top-right clearfix">
+                    <div class="email">
+                        <a href="mailto:info@moe.gov.sy">info@moe.gov.sy</a>
+                    </div>
+                </div>
+                <div class="top-left clearfix">
+                   <ul class="social-links clearfix">
+                                               <li><a href="https://www.facebook.com/moe.gov.sy" target="_blank"><span class="fab fa-facebook-f"></span></a></li>
+                                               <li><a href="https://www.youtube.com/channel/UCVdkFBcOtOuomvvwkXNXfIw" target="_blank"><span class="fab fa-youtube"></span></a></li>
+                                               <li><a href="https://twitter.com/moegovsy" target="_blank"><span class="fab fa-twitter"></span></a></li>
+                                           </ul>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    
+    <div class="header-main-box">
+        <div class="auto-container">
+            <div class="inner-container">
+                <div class="upper-row clearfix">
+                <!--Logo-->
+                    <div class="logo-box">
+                        <div class="logo">
+                            <a href="./" title="الجمهورية العربية السورية - وزارة الكهرباء">
+						        <img src="images/logo.png">
+							</a>
+                        </div>
+                    </div>
+                    <div class="left-info clearfix">
+                        
+                        <div class="link-box">
+                            <a href="http://complaints.moe.gov.sy/" class="theme-btn btn-style-one">
+                                <div class="btn-title">
+                                    <span class="btn-txt">ارسال شكوى</span>
+                                    <span class="btn-icon">
+                                        <span class="icon flaticon-arrows-1"></span> 
+                                    </span>
+                                </div>
+                            </a>
+                        </div>
+                        
+                    </div>
+                </div>
+                
+                <div class="lower-row">
+                <!--Nav Box-->
+                    <div class="nav-box clearfix">
+                        <div class="nav-outer clearfix">
+                        <!--Mobile Navigation Toggler-->
+                            <div class="mobile-nav-toggler">
+                                <span class="icon flaticon-menu-1"></span>
+                            </div>
+                            <!-- Main Menu -->
+                            <nav class="main-menu navbar-expand-md navbar-light">
+                                <div class="collapse navbar-collapse show clearfix" id="navbarSupportedContent">
+                                    <ul class="navigation clearfix">
+                                        <li class="current"><a href="./">الرئيسية</a></li>
+                                        <li class="dropdown "><a href="javascript:;">خدمات</a>
+                                            <ul>
+                                                <li><a href="./online-payments">الدفع الإلكتروني</a></li>
+                                                <li><a href="./identification-papers">أوراق ثبوتية</a></li>
+                                            </ul>
+                                        </li>
+                                        <li class="">
+                                                                                        <a href="./faq">تساؤلات ومساعدة</a>
+                                        </li>
+                                        <li class="dropdown "><a href="javascript:;">أرقام الطوارئ</a>
+                                            <ul>
+                                                                                                    <li><a href="./emergency-numbers/details/88">طوارىء محافظة دمشق</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/90">طوارىء محافظة ريف دمشق</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/91">طوارىء محافظة القنيطرة</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/92">طوارىء محافظة السويداء</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/93">طوارىء محافظة الحسكة</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/94">طوارىء محافظة دير الزور</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/95">طوارىء محافظة طرطوس</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/96">طوارىء محافظة حلب</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/97">طوارىء محافظة درعا</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/98">طوارىء محافظة حمص</a></li>
+                                                                                                        <li><a href="./emergency-numbers/details/99">طوارىء محافظة اللاذقية</a></li>
+                                                                                                </ul>
+                                        </li>
+                                        <li class="dropdown "><a href="javascript:;">المركز الإعلامي</a>
+                                            <ul>
+                                                <li><a href="./news">أخبار الوزارة</a></li>
+                                                                                                    <li><a href="https://www.facebook.com/moe.gov.sy" target="_blank">الوزارة على الفيسبوك</a></li>
+                                                                                                    <li><a href="https://www.youtube.com/channel/UCVdkFBcOtOuomvvwkXNXfIw" target="_blank">الوزارة على اليوتيوب</a></li>
+                                                                                                    <li><a href="https://twitter.com/moegovsy" target="_blank">الوزارة على التويتر</a></li>
+                                                                                            </ul>
+                                        </li>
+                                        <li class=""><a href="./tenders-offers">مناقصات وعروض</a></li>
+                                        <li class=""><a href="./laws-circulars">قوانين وتعاميم</a></li>
+                                        <li class=""><a href="./rationalize-consumption">ترشيد الاستهلاك</a></li>
+                                    </ul>
+                                </div>
+                            </nav>
+                        </div>
+                        <!--Search Btn-->
+                        <div class="search-btn">
+                            <button type="button" class="theme-btn search-toggler">
+                                <span class="fa fa-search"></span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!--End Header Upper-->
+    <!-- Sticky Header  -->
+    <div class="sticky-header">
+        <div class="auto-container clearfix">
+        <!--Logo-->
+            <div class="logo pull-right">
+                <a href="./" title="">
+                    <img src="images/logo-small.png" alt="الجمهورية العربية السورية - وزارة الكهرباء" title="الجمهورية العربية السورية - وزارة الكهرباء">
+                </a>
+            </div>
+            <!--left Col-->
+            <div class="pull-left">
+            <!-- Main Menu -->
+                <nav class="main-menu clearfix">
+                    <!--Keep This Empty / Menu will come through Javascript-->
+                </nav><!-- Main Menu End-->
+            </div>
+        </div>
+    </div><!-- End Sticky Menu -->
+    <!-- Mobile Menu  -->
+    <div class="mobile-menu">
+        <div class="menu-backdrop"></div>
+        <div class="close-btn">
+            <span class="icon flaticon-cancel"></span>
+        </div>
+        <nav class="menu-box">
+            <div class="nav-logo">
+                <a href="./">
+                    <img src="images/nav-logo.png" alt="" title="الجمهورية العربية السورية - وزارة الكهرباء">
+                </a>
+            </div>
+            <div class="menu-outer"></div>
+            <!--Social Links-->
+			<div class="social-links">
+			    <ul class="clearfix">
+                                            <li><a href="https://www.facebook.com/moe.gov.sy" target="_blank"><span class="fab fa-facebook-f"></span></a></li>
+                                            <li><a href="https://www.youtube.com/channel/UCVdkFBcOtOuomvvwkXNXfIw" target="_blank"><span class="fab fa-youtube"></span></a></li>
+                                            <li><a href="https://twitter.com/moegovsy" target="_blank"><span class="fab fa-twitter"></span></a></li>
+                    				</ul>
+            </div>
+        </nav>
+    </div><!-- End Mobile Menu -->
+</header>
+<!--Search Popup-->
+<div id="search-popup" class="search-popup" dir="rtl">
+    <div class="close-search theme-btn">
+        <span class="flaticon-cancel"></span>
+    </div>
+    <div class="popup-inner">
+        <div class="overlay-layer"></div>
+        <div class="search-form">
+            <form method="get" action="search.php">
+                <div class="form-group">
+                    <fieldset>
+                        <input type="search" class="form-control" name="s" value="" placeholder="أدخل كلمة البحث" required >
+                        <input type="submit" value="بحث" class="theme-btn">
+                    </fieldset>
+                </div>
+            </form>
+        </div>            
+    </div>
+</div>        <section class="banner-section banner-one">
+		<div class="banner-carousel strnix-carousel owl-theme owl-carousel" data-options='{"loop": true, "margin": 0, "autoheight":false, "lazyload":true, "nav": true, "dots": true, "autoplay": true, "autoplayTimeout": 6000, "smartSpeed": 300, "responsive":{ "0" :{ "items": "1" }, "768" :{ "items" : "1" } , "1000":{ "items" : "1" }}}'>
+						<div class="slide-item">
+				<div class="image-layer" style="background-image:url('./img/uploads1/larg/headers2021031407322710.jpg')"></div>
+				<div class="auto-container">
+					<div class="content-box">
+                        <div class="content">
+                            <div class="inner">
+								<div class="sub-title">إصلاحات وصيانة</div>
+								<h1>في كافة مكونات المنظومة الكهربائية</h1>
+																<div class="links-box">
+									<a href="http://moe.gov.sy/repairs-maintenance/" class="theme-btn btn-style-one" target="_blank">
+										<div class="btn-title">
+											<span class="btn-txt">اقرأ المزيد</span>
+											<span class="btn-icon">
+												<span class="icon flaticon-arrows-10"></span> 
+											</span>
+										</div>
+									</a>
+								</div>
+															</div>
+                        </div>
+					</div>  
+				</div>
+			</div>
+						<div class="slide-item">
+				<div class="image-layer" style="background-image:url('./img/uploads1/larg/headers2021031506055211.jpg')"></div>
+				<div class="auto-container">
+					<div class="content-box">
+                        <div class="content">
+                            <div class="inner">
+								<div class="sub-title">أعمال و مشاريع</div>
+								<h1>استراتيجية وزارة الكهرباء</h1>
+																<div class="links-box">
+									<a href="http://moe.gov.sy/projects-business/" class="theme-btn btn-style-one" target="_blank">
+										<div class="btn-title">
+											<span class="btn-txt">اقرأ المزيد</span>
+											<span class="btn-icon">
+												<span class="icon flaticon-arrows-10"></span> 
+											</span>
+										</div>
+									</a>
+								</div>
+															</div>
+                        </div>
+					</div>  
+				</div>
+			</div>
+						<div class="slide-item">
+				<div class="image-layer" style="background-image:url('./img/uploads1/larg/headers2021041208204212.jpg')"></div>
+				<div class="auto-container">
+					<div class="content-box">
+                        <div class="content">
+                            <div class="inner">
+								<div class="sub-title">التوجه نحو</div>
+								<h1>الطاقات المتجددة في توليد الكهرباء</h1>
+																<div class="links-box">
+									<a href="http://moe.gov.sy/renewable-energies/" class="theme-btn btn-style-one" target="_blank">
+										<div class="btn-title">
+											<span class="btn-txt">اقرأ المزيد</span>
+											<span class="btn-icon">
+												<span class="icon flaticon-arrows-10"></span> 
+											</span>
+										</div>
+									</a>
+								</div>
+															</div>
+                        </div>
+					</div>  
+				</div>
+			</div>
+					</div>
+</section>        <section class="featured-section" dir="rtl">
+    <div class="auto-container">
+        <div class="content-box wow fadeInUp" data-wow-delay="0ms"  data-wow-duration="2000ms">
+            <div class="row clearfix">
+            <!--Featured Block-->
+                <div class="featured-block-two col-lg-4 col-md-6 col-sm-12">
+                    <div class="inner-box">
+                        <div class="title">
+                            <h3>
+                                <span class="icon flaticon-power-1"></span>
+                                <span class="txt">إصلاح وصيانة</span>
+                            </h3>
+						</div>
+                            <div class="link-box">
+                                <a href="./repairs-maintenance">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد </span>
+                                </a>
+                            </div>
+							<div class="icon-box22">
+								<span class="icon flaticon-power-1"></span>
+							</div>
+                        </div>
+                    </div>
+                    <!--Featured Block-->
+                    <div class="featured-block-two col-lg-4 col-md-6 col-sm-12">
+                        <div class="inner-box">
+                            <div class="title">
+                                <h3>
+                                    <span class="icon flaticon-power-line"></span>
+                                    <span class="txt">مشاريع وأعمال</span>
+                                </h3>
+                            </div>
+                            <div class="link-box">
+                                <a href="./projects-business"><span class="icon flaticon-arrows-1"></span><span class="txt">اقرأ المزيد</span> </a>
+                            </div>
+							<div class="icon-box22">
+								<span class="icon flaticon-power-line"></span>
+							</div>
+                        </div>
+                    </div>
+                    <!--Featured Block-->
+                    <div class="featured-block-two col-lg-4 col-md-6 col-sm-12">
+                        <div class="inner-box">
+                            <div class="title">
+                                <h3>
+                                    <span class="icon  flaticon-solar-energy-4"></span>
+                                    <span class="txt">طاقة متجددة</span>
+                                </h3>
+                            </div>
+                            <div class="link-box">
+                                <a href="./renewable-energies">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+                            </div>
+							<div class="icon-box22">
+								<span class="icon  flaticon-solar-energy-4"></span>
+							</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<section class="call-to-action-three" style="background-image: url(images/about/c1.jpg);" dir="rtl">
+        <div class="auto-container">
+            <div class="row clearfix">
+                <div class="links-column col-md-12">
+                    <h2 style="color: white">تطبيق الشكاوى</h2>
+
+                    <div class="inner wow fadeInleft" data-wow-delay="0ms"  data-wow-duration="2000ms">
+                        <div class="links-box">
+                                                        <a href="./img/uploads1/app_20210912055907_8.apk" class="theme-btn btn-style-seven" target="_blank"><div class="btn-title"><span class="btn-txt">تحميل التطبيق</span><span class="btn-icon"><span class="icon flaticon-arrows-1"></span> </span></div></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<section class="services-section-two" dir="rtl">
+        <div class="auto-container">
+            <div class="left-image1">
+                <div class="image">
+                    <img src="images/main/service-left-icon.png" alt="">
+                </div>
+            </div>
+			<div class="row clearfix">
+            	<!--Image Column-->
+                <div class="image-column col-md-6  order-2">
+                    <div class="inner">
+                        <div class="image-box pt-md-5">
+                            <img src="./img/uploads1/larg/electricity_202104221031413.42" style="border:5px solid #e2e2e2">
+                        </div>
+                    </div>
+                </div>
+			
+                <div class="text-column col-md-6 order-1">
+                    <div class="inner">
+                        <div class="sec-title wow fadeInRight" data-wow-delay="0ms"  data-wow-duration="1000ms">
+                            
+                            <h2>كيفك تصلنا الكهرباء؟</h2>
+
+                        </div>
+                        <div class="text-content wow fadeInRight" data-wow-delay="0ms"  data-wow-duration="1000ms">
+                                <p>تمرّ عملية توليد الكهرباء بعدة مراحل وعبر منظومة معقدة قبل أن تصل إلى المنازل وغيرها .</p>
+
+<p><strong>المرحلة الأولى : توليد الكهرباء</strong><br />
+يتم توليد الكهرباء ضمن محطات ضخمة لتوليد الكهرباء عن طريق تسخين الماء ليتنج البخار الذي يدوّر توربينات موصولة بمولدات كهربائية تدور لتولد الكهرباء، وتعمل هذه المحطات على الغاز أو الفيول وقد يتم توليد الكهرباء من مصادر الطاقة البديلة مثل طاقة الشمس والرياح.</p>
+
+<p><strong>المرحلة الثانية: نقل الكهرباء عبر شبكات النقل</strong><br />
+قبل نقل الكهرباء يجب رفع جهدها عبر محولات ليتم نقلها بعدها عبر خطوط التوتر العالي والتي تربطها أبراج ضخمة ممتدة عبر مئات الكيلومترات من محطات التوليد لتصل إلى محطات تحويل الكهرباء.</p>
+
+<p><strong>المرحلة الثالثة: توزيع الكهرباء</strong><br />
+والتي تبدأ في محطات التحويل بتخفيض جهد الكهرباء من خلال محطات فرعية تختص بتوزيع الكهرباء، حيث تقوم هذه المحطّات بتوجيه الكهرباء ذات الجُهد العالي من خطوط النقل إلى محوّلات خافضة للجهد، وفي النهاية تصل الكهرباء إلى مركز التحويل الموجود في حيّك ومنه عبر كبل تصل الكهرباء إلى منزلك.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+</section>
+
+
+
+<section class="services-section-two" dir="rtl">
+        <div class="pattern-images">
+            <div class="pattern-image-left"><img src="images/resource/faded-image-1.jpg" alt=""></div>
+            <div class="pattern-image-right"><img src="images/resource/faded-image-2.jpg" alt=""></div>
+        </div>
+
+        <div class="auto-container">
+            <div class="sec-title-two wow fadeInUp" data-wow-delay="200ms" data-wow-duration="1200ms">
+				<h3>
+                    <span class="logo_bolt2">
+                        <img src="images/bolt.gif" alt="current">
+                    </span>
+                    www.moe.gov.sy
+                    <span class="logo_bolt2">
+                        <img src="images/bolt.gif" alt="current">
+                    </span>
+                </h3>
+				<h2>آخر الأخبار</h2>
+			</div>
+
+            <div class="services-carousel strnix-carousel owl-theme owl-carousel" data-options='{"loop": true, "margin": 30, "autoheight":true, "lazyload":true, "nav": true, "dots": true, "autoplay": true, "autoplayTimeout": 6000, "smartSpeed": 500, "responsive":{ "0" :{ "items": "1" }, "600" :{ "items" : "1" }, "768" :{ "items" : "2" }, "800":{ "items" : "2" }, "1024":{ "items" : "2" }, "1200":{ "items" : "3" }}}'>
+
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20260218032408_538.jpg" alt="إليكم شروط إعادة تأهيل خط الربط الأردني وفق إعلان مؤسسة نقل وتوزيع الكهرباء">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/538"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/538">
+                                    إليكم شروط إعادة تأهيل خط الربط الأردني وفق إعلان مؤسسة نقل وتوزيع الكهرباء                                </a>
+                            </h3>
+                            <div class="text">
+                                 أعلنت المؤسسة العامة لنقل وتوزيع الكهرباء عن حاجتها لإعادة تأهيل خط الربط الأردني 400ك.ف من محطة...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/538">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20260119101659_537.jpe" alt="الأثر البيئي والاجنماعي ESIA لمشروع الكهرباء الطارئ في سوريا SEEP">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/537"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/537">
+                                    الأثر البيئي والاجنماعي ESIA لمشروع الكهرباء الطارئ في سوريا SEEP                                </a>
+                            </h3>
+                            <div class="text">
+                                 تم تحديد&nbsp;الأثر البيئي والاجنماعي ESIA لمشروع الكهرباء الطارئ في سوريا SEEP وفق التقرير المرفق :
+
+التفاصيل من...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/537">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20251029013110_536.jpg" alt="للجهات الراغبة بالحصول على شهادة اعتمادية من بحوث الطاقة.. إليكم الشروط ؟">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/536"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/536">
+                                    للجهات الراغبة بالحصول على شهادة اعتمادية من بحوث الطاقة.. إليكم الشروط ؟                                </a>
+                            </h3>
+                            <div class="text">
+                                 أصدر المركز الوطني لبحوث الطاقة الأسس و المعايير القانونية و الإدارية و الفنية الواجب توفرها في...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/536">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20250903014353_535.jpg" alt="ورشة عمل بشأن الشركات الاستشارية المشرفة على متابعة منحة البنك الدولي ">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/535"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/535">
+                                    ورشة عمل بشأن الشركات الاستشارية المشرفة على متابعة منحة البنك الدولي                                 </a>
+                            </h3>
+                            <div class="text">
+                                 ورشة عمل للتواصل مع قطاع الأعمال حول اختيار الشركة الاستشارية للمتابعة والاشراف على مرحلة تنفيذ المشروع...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/535">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20250812085827_534.png" alt="الشركة العامة لتوليد الكهرباء في الزارة تعلن عن مناقصة جديدة">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/534"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/534">
+                                    الشركة العامة لتوليد الكهرباء في الزارة تعلن عن مناقصة جديدة                                </a>
+                            </h3>
+                            <div class="text">
+                                 &nbsp;
+
+أعلنت الشركة العامة لتوليد الطاقة الكهربائية في الزارة عن طرح مناقصة بالظرف المختوم للتعاقد مع متعهد...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/534">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                                <div class="service-block-three">
+                    <div class="inner-box">
+                        <div class="image-box">
+                            <figure class="image">
+                                <img src="./img/uploads1/medium/news20250811102842_533.jpg" alt="صيانة في محطة تحويل حماة2">
+                            </figure>
+                            <a class="overlay-icon" href="./news/details/533"></a>
+                        </div>
+                        <div class="lower-box">
+                            <h3>
+                                <a href="./news/details/533">
+                                    صيانة في محطة تحويل حماة2                                </a>
+                            </h3>
+                            <div class="text">
+                                 نفذت #وحدة_العمليات_التشغيلية_في_المنطقة_الوسطى - دائرة تشغيل حماة اليوم ، أعمال صيانة شاملة في محطة تحويل حماة 2...                            </div>
+                            <div class="link-box">
+                                <a href="./news/details/533">
+                                    <span class="icon flaticon-arrows-1"></span>
+                                    <span class="txt">اقرأ المزيد</span>
+                                </a>
+								<div class="icon-box22">
+								    <span class="icon flaticon-creative"></span>
+							    </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                            </div>
+        </div>
+    </section>        
+<footer class="main-footer footer-style-five" dir="rtl">
+    
+    <div class="widgets-section">
+        <div class="auto-container">
+            <div class="row clearfix">
+                
+                        <div class="footer-column col-md-3">
+                            <div class="footer-widget links-widget">
+                                <div class="widget-title">
+                                    <h3>شهداؤنا</h3>
+                                </div>
+                                <div class="widget-content">
+                                    <a href="./ministry-electricity-martyrs">
+                                        <img src="./img/uploads1/larg/">
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+						
+                        <div class="footer-column col-md-3">
+                            <div class="footer-widget links-widget">
+                                <div class="widget-title">
+                                    <h3>الجهات التابعة لوزارة الكهرباء</h3>
+                                </div>
+                                <div class="widget-content">
+                                    <ul>
+                                                                                <li><a href="http://tde.gov.sy/ar" target="_blank">المؤسسة العامة لنقل وتوزيع الكهرباء</a></li>
+                                                                                <li><a href="http://peeg.gov.sy/" target="_blank">المؤسسة العامة لتوليد الكهرباء</a></li>
+                                                                                <li><a href="http://www.nerc.gov.sy/" target="_blank">المركز الوطني لبحوث الطاقة</a></li>
+                                                                            </ul>
+                                </div>
+                            </div>
+                        </div>
+
+                <!--Column-->
+                <div class="footer-column col-md-3">
+                    <div class="footer-widget about-widget">
+                        <div class="widget-title">
+                            <h3>تطبيق خدمات المشتركين</h3>
+                        </div>
+                        <div class="widget-content">
+                                                        <a href="./img/uploads1/app_20210912055907_8.apk" target="_blank">
+                                <img src="./img/uploads1/larg/app_202109140900211.jpg">
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="footer-column col-md-3">
+                    <div class="footer-widget gallery-widget">
+                        <div class="widget-title">
+                            <h3>تواصل معنا</h3>
+                        </div>
+                        <div class="info">
+                            <!--Info Block-->
+                                                                                                                <!--Info Block-->
+                            <div class="info-block">
+                                <div class="icon-box">
+                                    <span class="icon">
+                                        <i class="fa fa-envelope-open"></i>
+                                    </span>
+                                </div>
+                                <strong>البريد الإلكتروني</strong>
+                                <div class="info-text">
+                                    <a href="mailto:info@moe.gov.sy">info@moe.gov.sy</a>
+                                </div>
+                            </div>
+                                                    </div>
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </div>
+    <!-- Footer Bottom -->
+    <div class="footer-bottom">
+        <div class="auto-container">
+            <div class="inner clearfix">
+            <!--Scroll to top-->
+                <div class="scroll-top-footer scroll-to-target" data-target="html"><span class="flaticon-arrows"></span></div>
+                <!--copyright-->
+                <div class="copyright" ><span>جميع الحقوق محفوظة لموقع وزارة الكهرباء © 2026</span></div>
+                <div class="footer-nav">
+                    <ul class="clearfix">
+                        <li><a href="#"> Powered by: tss-est.net</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</footer>    </div>
+    <script src="js/jquery.js"></script>
+<script src="js/popper.min.js"></script>
+<script src="js/bootstrap.min.js"></script>
+<script src="js/jquery-ui.js"></script>
+<script src="js/jquery.fancybox.js"></script>
+<script src="js/owl.js"></script>
+<script src="js/appear.js"></script>
+<script src="js/wow.js"></script>
+<script src="js/scrollbar.js"></script>
+<script src="js/mixitup.js"></script>
+<script src="js/paroller.js"></script>
+<script src="js/element-in-view.js"></script>
+<script src="js/custom-script.js"></script>
+    
+</body>
+</html>
